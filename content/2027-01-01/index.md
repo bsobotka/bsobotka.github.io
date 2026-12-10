@@ -14,5 +14,5 @@ description: |
   I don't know the people in this photo.
   
   The park was beautiful.
-categories: ["year: 2018", "location: Colorado", "subject: nature", "subject: landscape photography", "orientation: landscape", "color mode" color"]
+categories: ["year: 2018", "location: Colorado", "subject: nature", "subject: landscape photography", "orientation: landscape", "color mode: color"]
 ---
