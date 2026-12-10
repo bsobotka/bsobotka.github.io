@@ -12,3 +12,20 @@ body {
   background-color: #212121 !important;
   color: #f4f4f5 !important;
 }
+
+/* Distinct styling for hyperlinks across text content */
+.prose-text a {
+  color: #60a5fa !important;
+  text-decoration: underline !important;
+  text-underline-offset: 3px;
+}
+
+.prose-text a:hover {
+  color: #93c5fd !important;
+}
+
+/* Underline other text links without affecting photo tiles */
+main a:not(:has(img)) {
+  text-decoration: underline;
+  text-underline-offset: 3px;
+}
